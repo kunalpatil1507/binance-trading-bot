@@ -1,0 +1,6 @@
+2025-10-23 15:22:01,123 | INFO  | Placing MARKET order: BUY BTCUSDT qty=0.001 price=None stopPrice=None
+2025-10-23 15:22:01,125 | INFO  | REQUEST -> /fapi/v1/order payload: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'timestamp': 1766830921125, 'signature': '...'}
+2025-10-23 15:22:02,001 | INFO  | RESPONSE status_code=200
+2025-10-23 15:22:02,002 | DEBUG | RESPONSE text: {"orderId":1234567,"symbol":"BTCUSDT", ... }
+2025-10-23 15:22:02,003 | INFO  | Order result:
+2025-10-23 15:22:02,003 | INFO  | {'orderId': 1234567, 'symbol': 'BTCUSDT', 'status': 'NEW', ...}
